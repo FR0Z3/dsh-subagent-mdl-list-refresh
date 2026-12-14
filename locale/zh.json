@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "子代理模型刷新",
+    "description": "按当前设置刷新已有会话的子代理模型白名单，让后加的模型无需新建会话即可选用。",
+    "detail": "docs/DETAIL.md"
+  },
+  "row": {
+    "title": "子代理模型刷新",
+    "description": "按当前设置刷新已有会话的子代理模型白名单。"
+  },
+  "settings": {
+    "title": "子代理模型刷新",
+    "description": "会话在创建时记下可用的子代理模型，并在此后一直沿用这份清单。这个页面用当前的子代理设置刷新正在运行的会话。",
+    "enabled": "启用",
+    "enabledHint": "关闭后所有刷新都停止，包括会话恢复时的自动刷新。",
+    "auto": "恢复时自动刷新",
+    "autoHint": "会话再次打开时重新读取设置，只在记录的白名单过期时才写入。",
+    "tool": "向模型提供刷新工具",
+    "toolHint": "让模型在委派前自行比对并刷新它所在的会话。",
+    "scope": "刷新范围",
+    "scopeAll": "本窗口中所有已打开的会话",
+    "scopeAllHint": "只刷新当前窗口里加载的会话；已关闭的会话会在下次打开时自动纠正。",
+    "refresh": "刷新已打开的会话",
+    "refreshHint": "只为记录的白名单与设置不一致的会话写入。",
+    "refreshDry": "预览",
+    "refreshDryHint": "只报告会有什么变化，不写入任何内容。",
+    "busy": "处理中…",
+    "resultTitle": "结果",
+    "resultNone": "没有已打开的会话需要改动。",
+    "resultChanged": "已更新 {count} 个会话",
+    "resultCurrent": "{count} 个已是最新",
+    "resultSkipped": "{count} 个已跳过",
+    "resultFailed": "{count} 个失败",
+    "resultTotal": "共 {count} 个已打开的会话",
+    "resultDry": "预览：{count} 个会话将会变化",
+    "settingAvailable": "设置授权：{routes}",
+    "settingUnavailable": "子代理模型设置不可用（{reason}），无法刷新。",
+    "projectionCompat": "兼容模式：较新的策略会覆盖已记录的那份。",
+    "projectionDegraded": "降级运行：{reason}。只能为没有记录过白名单的会话写入。",
+    "failures": "失败项",
+    "commandHint": "/subagent-models 查看本会话可用的路线；/subagent-models refresh 重新读取设置。",
+    "unavailable": "本窗口没有加载刷新能力。"
+  }
+}

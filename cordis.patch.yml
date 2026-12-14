@@ -1,0 +1,17 @@
+# Subagent model refresh: let an existing conversation select a model that was
+# added to the subagent setting after that conversation started.
+#
+# The row id doubles as the settings namespace the Client card edits, so keep it
+# identical to the package name. Every field is volatile: the settings page
+# writes them and a change must take effect on the next refresh rather than
+# restarting the plugin.
+- insert:
+    - id: subagent-models-refresh
+      name: 'dsh-subagent-models-refresh'
+      config:
+        enabled: true
+        autoRefreshOnAgentStart: true
+        exposeTool: true
+        toolName: refresh_subagent_models
+        commandName: subagent-models
+        exposeClientRoute: true

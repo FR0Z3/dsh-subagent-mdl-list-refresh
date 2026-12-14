@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "Subagent model refresh",
+    "description": "Refreshes an existing conversation's subagent model allowlist from the current setting, so a newly added model becomes selectable without starting a new conversation.",
+    "detail": "docs/DETAIL.md"
+  },
+  "row": {
+    "title": "Subagent model refresh",
+    "description": "Refreshes an existing conversation's subagent model allowlist from the current setting."
+  },
+  "settings": {
+    "title": "Subagent model refresh",
+    "description": "A conversation records the subagent models it may use when it is created, and keeps that list for its whole life. This page refreshes the list of a running conversation from the current subagent setting.",
+    "enabled": "Enabled",
+    "enabledHint": "Turning this off stops every refresh, including the automatic one when a conversation resumes.",
+    "auto": "Refresh on resume",
+    "autoHint": "Re-read the setting when a conversation is opened again, and write only when its recorded list is out of date.",
+    "tool": "Expose the refresh tool to the model",
+    "toolHint": "Lets the model compare and refresh its own conversation before delegating.",
+    "scope": "Refresh scope",
+    "scopeAll": "Every open conversation in this window",
+    "scopeAllHint": "Only conversations loaded in this window are refreshed; a closed one is corrected the next time it is opened.",
+    "refresh": "Refresh open conversations",
+    "refreshHint": "Writes only for conversations whose recorded list differs from the setting.",
+    "refreshDry": "Preview",
+    "refreshDryHint": "Report what would change without writing anything.",
+    "busy": "Working…",
+    "resultTitle": "Result",
+    "resultNone": "No open conversation needed a change.",
+    "resultChanged": "{count} conversation(s) updated",
+    "resultCurrent": "{count} already current",
+    "resultSkipped": "{count} skipped",
+    "resultFailed": "{count} failed",
+    "resultTotal": "{count} open conversation(s)",
+    "resultDry": "Preview: {count} conversation(s) would change",
+    "settingAvailable": "Setting authorizes: {routes}",
+    "settingUnavailable": "The subagent model setting is unavailable ({reason}); nothing can be refreshed.",
+    "projectionCompat": "Compatibility mode: a newer policy now wins over the recorded one.",
+    "projectionDegraded": "Degraded: {reason}. Only conversations with no recorded list can be written.",
+    "failures": "Failures",
+    "commandHint": "/subagent-models shows what this conversation may use; /subagent-models refresh re-reads the setting.",
+    "unavailable": "The refresh capability is not loaded in this window."
+  }
+}

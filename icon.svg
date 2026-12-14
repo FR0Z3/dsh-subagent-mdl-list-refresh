@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Subagent model refresh">
+  <!-- Refresh ring: an open arc that reads as a circular arrow. -->
+  <path d="M27.2 12.6A11 11 0 1 0 29 18" fill="none" stroke="#4a6fa5" stroke-width="3" stroke-linecap="round"/>
+  <path d="M28.6 9.1l.9 5.3-5.2-1.4z" fill="#4a6fa5"/>
+  <!-- The route list inside: two model endpoints and the route between them. -->
+  <path d="M15.4 18h5.2" fill="none" stroke="#6f9bd1" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="13.2" cy="18" r="2.5" fill="#6f9bd1"/>
+  <circle cx="22.8" cy="18" r="2.5" fill="#6f9bd1"/>
+</svg>
